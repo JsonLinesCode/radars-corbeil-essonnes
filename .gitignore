@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Jupyter / R
+.ipynb_checkpoints/
+.Rhistory
+.RData
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

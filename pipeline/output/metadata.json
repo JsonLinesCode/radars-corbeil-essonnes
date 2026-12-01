@@ -1,0 +1,26 @@
+{
+  "source_donnees": "simulee",
+  "avertissement": "DONNÉES SIMULÉES : ne pas présenter comme des résultats.",
+  "genere_le": "2026-11-29T18:22:08",
+  "periode": {
+    "debut": "2026-09-07",
+    "fin": "2026-11-01"
+  },
+  "date_activation_afficheur": "2026-09-28",
+  "fichiers_entree": {
+    "export": "/home/antoine/Documents/Cours/M2DS/donnees_simulees_radars/radars_sim/data/export_radar_15min.csv",
+    "sites": "/home/antoine/Documents/Cours/M2DS/donnees_simulees_radars/radars_sim/data/sites.csv",
+    "meteo": "/home/antoine/Documents/Cours/M2DS/donnees_simulees_radars/radars_sim/data/meteo_simulee.csv"
+  },
+  "tables": {
+    "mesures_15min": 26880,
+    "indicateurs_jour": 280,
+    "synthese_avant_apres": 25,
+    "effet_corrige_temoin": 16,
+    "effet_dans_le_temps": 40,
+    "profil_horaire": 480,
+    "distribution_vitesses": 80,
+    "qualite_donnees": 280,
+    "etat_parc": 10
+  }
+}

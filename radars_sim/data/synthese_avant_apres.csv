@@ -1,0 +1,8 @@
+,nb_vehicules_jour,nb_vehicules_jour,vitesse_moy,vitesse_moy,v85,v85,taux_depassement,taux_depassement,taux_depassement_important,taux_depassement_important
+phase,apres,avant,apres,avant,apres,avant,apres,avant,apres,avant
+radar_id,,,,,,,,,,
+R01,1127.429,1181.619,30.303,34.06,35.086,39.34,0.436,0.735,0.036,0.116
+R02,4177.886,4362.524,44.775,48.084,51.657,56.0,0.189,0.361,0.023,0.059
+R03,3137.971,3259.905,42.94,45.903,49.514,53.374,0.128,0.256,0.014,0.032
+R04,2690.0,2813.429,42.092,45.052,48.543,52.524,0.1,0.219,0.01,0.024
+T01,2316.6,2254.857,43.884,44.038,51.2,51.381,0.174,0.182,0.018,0.019

@@ -1,0 +1,11 @@
+radar_id,emplacement,fabricant,energie,statut,type,limite_kmh,latitude,longitude,nb_jours_periode,nb_jours_valides,premiere_mesure,derniere_mesure,taux_jours_valides_pct,donnees_disponibles
+R01,Rue Waldeck Rousseau,Elan Cité,solaire,en service,radar,30,,,56,56,2026-09-07,2026-11-01,100.0,True
+R02,Boulevard de Fontainebleau,Elan Cité,solaire,en service,radar,50,,,56,56,2026-09-07,2026-11-01,100.0,True
+R03,Boulevard Henri Dunant,Elan Cité,solaire,en service,radar,50,,,56,56,2026-09-07,2026-11-01,100.0,True
+R04,Avenue du 8 mai 1945,Elan Cité,solaire,en service,radar,50,,,56,56,2026-09-07,2026-11-01,100.0,True
+R05,Rue Saint Spire,Elan Cité,solaire,HS (vandalisé),radar,30,,,56,0,,,0.0,False
+R06,Rue de la Papeterie (n°100),ARP Signal / Luxys,secteur,HS (remplacement prévu),radar,30,,,56,0,,,0.0,False
+R07,Rue de la Papeterie (n°153),ARP Signal / Luxys,secteur,HS (remplacement prévu),radar,30,,,56,0,,,0.0,False
+R08,Rue du Bas-Coudray (1),ARP Signal / Luxys,secteur,HS (remplacement prévu),radar,30,,,56,0,,,0.0,False
+R09,Rue du Bas-Coudray (2),ARP Signal / Luxys,secteur,HS (remplacement prévu),radar,30,,,56,0,,,0.0,False
+T01,Axe adjacent témoin (fictif),-,-,fictif,temoin,50,,,56,56,2026-09-07,2026-11-01,100.0,True
